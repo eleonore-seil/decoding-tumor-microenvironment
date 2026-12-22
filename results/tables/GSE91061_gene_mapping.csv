@@ -1,0 +1,14 @@
+gene_symbol,entrez_id,present_in_matrix
+CCR7,1236,True
+GNLY,10578,True
+GZMB,3002,True
+GZMK,3003,True
+HAVCR2,84868,True
+LAG3,3902,True
+LEF1,51176,True
+NKG7,4818,True
+PDCD1,5133,True
+PRF1,5551,True
+TCF7,6932,True
+TIGIT,201633,True
+TOX,9760,True
