@@ -125,9 +125,9 @@ Processed results, figures and notebooks are organized within the repository.
 
 ### Project Status
 
-**Computational analysis completed.**
+**Computational analysis completed.Scientific report completed and uploaded to the repository.**
 
-Scientific report and project presentation are the next steps.
+The project includes the analysis notebooks, results, figures, and final scientific report.
 
 ---
 
